@@ -1,7 +1,8 @@
 # OpenBot Mobile
 
-OpenBot for iOS and Android. It is an Expo app (React Native, Expo Router) and it talks to OpenBot
-Cloud.
+OpenBot for iOS and Android. It is an Expo app (React Native, Expo Router).
+
+This fork targets the self-hosted deployment at https://openbot.mengfei.tech.
 
 - What the app is for, and the stack it is built with:
   [docs/app-guidelines.md](../docs/app-guidelines.md).
@@ -31,10 +32,10 @@ Run `npm run ios` or `npm run android` again after you add a native dependency o
 
 The app is on Expo SDK 58, which builds with Xcode 27.
 
-`.env` holds the address of the OpenBot the app talks to: OpenBot Cloud's API,
-`https://api.open.bot`. To build the app for your own OpenBot, also set
-`EXPO_PUBLIC_EAS_PROJECT_ID` to your own Expo project's id; left empty, the app is built for
-OpenBot Cloud's project.
+`.env` holds the address of the OpenBot the app talks to. This fork uses the self-hosted
+deployment, `https://openbot.mengfei.tech`, the same address the builds in `eas.json` use. Set
+`EXPO_PUBLIC_EAS_PROJECT_ID` to this fork's Expo project id once that project exists; left empty,
+the app is built for OpenBot Cloud's Expo project.
 
 Add a dependency with `npx expo install <name>`. It picks the version this Expo SDK was built with.
 
@@ -68,7 +69,7 @@ a link to install it. `eas.json` holds the build profiles:
 | `preview` | The app as people will get it, installed from a link. | A try of a change before the stores. |
 | `production` | The build for the App Store and Google Play. | A release. |
 
-Every profile builds the app for OpenBot Cloud.
+Every profile builds the app for the self-hosted deployment at https://openbot.mengfei.tech.
 
 To start a build from your machine, you must be a member of the Expo organization:
 

@@ -2,7 +2,7 @@
   "cli": { "version": ">= 27.0.0", "appVersionSource": "remote" },
   "build": {
     "base": {
-      "env": { "EXPO_PUBLIC_SERVER_URL": "https://api.open.bot" }
+      "env": { "EXPO_PUBLIC_SERVER_URL": "https://openbot.mengfei.tech" }
     },
     "development": {
       "extends": "base",
