@@ -1,8 +1,14 @@
 {
-  "cli": { "version": ">= 27.0.0", "appVersionSource": "remote" },
+  "cli": {
+    "version": ">= 27.0.0",
+    "appVersionSource": "remote"
+  },
   "build": {
     "base": {
-      "env": { "EXPO_PUBLIC_SERVER_URL": "https://openbot.mengfei.tech" }
+      "env": {
+        "EXPO_PUBLIC_SERVER_URL": "https://openbot.mengfei.tech",
+        "EXPO_PUBLIC_EAS_PROJECT_ID": "17de9c3e-5d7e-4b62-bbbb-80a488d38039"
+      }
     },
     "development": {
       "extends": "base",
@@ -11,7 +17,9 @@
     },
     "development-simulator": {
       "extends": "development",
-      "ios": { "simulator": true }
+      "ios": {
+        "simulator": true
+      }
     },
     "preview": {
       "extends": "base",
@@ -26,8 +34,13 @@
   },
   "submit": {
     "production": {
-      "android": { "track": "internal" },
-      "ios": { "appleTeamId": "FHRBUNLTRH", "ascAppId": "6839378233" }
+      "android": {
+        "track": "internal"
+      },
+      "ios": {
+        "appleTeamId": "FHRBUNLTRH",
+        "ascAppId": "6839378233"
+      }
     }
   }
 }
